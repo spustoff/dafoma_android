@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SphereShift</string>
+    <string name="game_title">SphereShift</string>
+    <string name="game_subtitle">Navigate • Collect • Survive</string>
+    <string name="play_game">Play Game</string>
+    <string name="start_tutorial">Start Tutorial</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="high_score">High Score</string>
+    <string name="current_level">Current Level</string>
+    <string name="score">Score</string>
+    <string name="level">Level</string>
+    <string name="lives">Lives</string>
+    <string name="time">Time</string>
+    <string name="gems">Gems</string>
+    <string name="game_over">Game Over</string>
+    <string name="level_complete">Level Complete!</string>
+    <string name="final_score">Final Score</string>
+    <string name="level_reached">Level Reached</string>
+    <string name="gems_collected">Gems Collected</string>
+    <string name="play_again">Play Again</string>
+    <string name="menu">Menu</string>
+    <string name="next_level">Next Level</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="start_game">Start Game</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="movement_controls">Movement Controls</string>
+    <string name="collect_gems">Collect Gems</string>
+    <string name="avoid_obstacles">Avoid Obstacles</string>
+    <string name="set_up_profile">Set Up Your Profile</string>
+    <string name="player_name">Player Name</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="create_profile">Create Profile</string>
+    <string name="all_time">All Time</string>
+    <string name="weekly">Weekly</string>
+    <string name="no_scores_yet">No scores yet. Be the first to play!</string>
+    <string name="no_scores_this_week">No scores this week. Start playing!</string>
+    <string name="skip">Skip</string>
+    <string name="got_it">Got it!</string>
+    <string name="next">Next</string>
+    <string name="start_playing">Start Playing!</string>
+</resources>
